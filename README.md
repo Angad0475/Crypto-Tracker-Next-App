@@ -1,16 +1,29 @@
-# React + Vite
+# Crypto Price Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and performance-focused web application that displays real-time cryptocurrency prices, market data, and trends using a public crypto API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Real-time cryptocurrency price tracking
+- Live market data including 24h price changes
+- Search and filter functionality for quick coin lookup
+- Responsive UI optimized for desktop and mobile devices
+- Efficient data fetching and state handling for smooth updates
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- Next.js
+- TypeScript
+- Tailwind CSS
+- REST APIs (CoinGecko)
+- Git
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📊 Key Highlights
+- Implemented dynamic API integration to fetch and display live crypto market data
+- Built reusable and scalable UI components
+- Optimized rendering and data updates for better performance
+- Ensured cross-device compatibility with responsive layouts
